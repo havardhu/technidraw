@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Tomteplan.Core/Tomteplan.Core.csproj" />
+  <Project Path="Tomteplan.Infrastructure/Tomteplan.Infrastructure.csproj" />
+  <Project Path="Tomteplan.Api/Tomteplan.Api.csproj" />
+  <Project Path="Tomteplan.Tests/Tomteplan.Tests.csproj" />
+</Solution>

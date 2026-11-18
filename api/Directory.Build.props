@@ -1,0 +1,12 @@
+<Project>
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <!-- Run through the signed dotnet host instead of an unsigned .exe of our own.
+         Windows application control (Smart App Control, WDAC) blocks freshly built unsigned executables. -->
+    <UseAppHost>false</UseAppHost>
+  </PropertyGroup>
+</Project>

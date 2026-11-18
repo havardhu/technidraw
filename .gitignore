@@ -1,0 +1,25 @@
+# web
+node_modules/
+web/dist/
+*.local
+
+# api
+bin/
+obj/
+api/**/data/
+*.db
+*.db-shm
+*.db-wal
+
+# editors and OS
+.vs/
+.vscode/
+.idea/
+*.user
+.DS_Store
+Thumbs.db
+
+# never commit settings with secrets
+.env
+.env.*
+!.env.example

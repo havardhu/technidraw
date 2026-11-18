@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <RootNamespace>Tomteplan.Api</RootNamespace>
+    <InvariantGlobalization>true</InvariantGlobalization>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Tomteplan.Core\Tomteplan.Core.csproj" />
+    <ProjectReference Include="..\Tomteplan.Infrastructure\Tomteplan.Infrastructure.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="Tomteplan.Tests" />
+  </ItemGroup>
+</Project>
